@@ -3,21 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bottó Csaba - Potfólió</title>
+    <title>Bottó Csaba - Portfólió</title>
     <link rel="stylesheet" href="css/defaults.css" />
     <link rel="stylesheet" href="css/navbar.css" />
+    <script src="js/navbar.js" defer></script>
   </head>
   <body>
     <div class="navbar">
       <h1>Bottó Csaba</h1>
-      <ul></ul>
-      <li><a href="#bemutatkozas">Bemutatkozás</a></li>
-      <li><a href="#tanulmanyaim">Tanulmányaim</a></li>
-      <li><a href="#projektjeim">Projektjeim</a></li>
-      <button>
+      <ul>
+        <li><a href="#bemutatkozas">Bemutatkozás</a></li>
+        <li><a href="#tanulmanyaim">Tanulmányaim</a></li>
+        <li><a href="#projektjeim">Projektjeim</a></li>
+      </ul>
+      <button id="close-menu" onclick="closeMenu()">
         <img src="close.svg" />
       </button>
-      <button>
+      <button id="open-menu" class="open" onclick="openMenu()">
         <img src="menu.svg" />
       </button>
     </div>

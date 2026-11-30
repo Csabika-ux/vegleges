@@ -1,0 +1,43 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background-color: lightgray;
+}
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: auto;
+}
+.navbar img {
+  width: 50px;
+}
+.navbar #open-menu,
+.navbar #close-menu {
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: none;
+}
+@media screen and (max-width: 800px) {
+  .navbar #open-menu.open,
+  .navbar #close-menu.open {
+    display: block;
+  }
+  .navbar ul {
+    background-color: rgb(98, 68, 186);
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    flex-direction: column;
+    padding-top: 2rem;
+    overflow-x: hidden;
+    transition: 0.4s ease-out;
+  }
+  .navbar ul.open {
+    width: 100%;
+  }
+}
